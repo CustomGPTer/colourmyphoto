@@ -1,11 +1,15 @@
-The first release of Colour My Photo.
+Colour My Photo 1.0.1
 
-- Turn any photo into a colour-by-number picture: square pixels (40 to 300 across) or shaped, outlined regions in five detail levels, with 8 to 64 colours you can change.
-- Prepare the photo first: crop, rotate, adjust, six styles, and an on-phone cut-out to colour just the subject.
-- Pinch and drag with two fingers to zoom and move; tap or drag to colour; fill an area or a whole colour; unlimited undo.
-- Find next, colour highlighting, a mini-map, hold to see your photo, and colour-blind, large-number, high-contrast and left-hand options.
-- Save a crisp PNG up to print size, a before-and-after, a replay video or GIF, or a printable A4 sheet with a colour key.
-- Streaks, stats and achievements, folders, an app lock, encrypted storage and password-protected backups.
-- No internet permission, no accounts, no adverts and no tracking.
+- Starting a new picture now always opens it straight away for colouring.
+- Press and hold a cell to pick its colour, now without needing to move your finger.
+- A second finger that lands just after the first now zooms without leaving a stray mark.
+- Replay GIFs keep your picture's true colours.
+- Replays play more smoothly on big pictures.
+- Saving keeps up while you colour, without slowing the screen.
+- The finished picture is saved before the celebration opens.
+- Status bar icons match the light or dark theme you choose.
+- The lock screen is ready the moment the app opens.
+- The opening screen plays only when you launch the app, not from the widget or the share menu.
+- Outlines are on by default when saving a regions picture.
 
-Android 10 or later. SHA-256 is in SHA256SUMS.
+Android 10 or later. SHA-256 is in SHA256SUMS. Installs over 1.0.0 and keeps everything.
