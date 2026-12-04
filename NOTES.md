@@ -1,15 +1,7 @@
-Colour My Photo 1.0.1
+Colour My Photo 1.0.2
 
-- Starting a new picture now always opens it straight away for colouring.
-- Press and hold a cell to pick its colour, now without needing to move your finger.
-- A second finger that lands just after the first now zooms without leaving a stray mark.
-- Replay GIFs keep your picture's true colours.
-- Replays play more smoothly on big pictures.
-- Saving keeps up while you colour, without slowing the screen.
-- The finished picture is saved before the celebration opens.
-- Status bar icons match the light or dark theme you choose.
-- The lock screen is ready the moment the app opens.
-- The opening screen plays only when you launch the app, not from the widget or the share menu.
-- Outlines are on by default when saving a regions picture.
+- Fixes "That photo couldn't be opened": photos from the camera, your gallery and the share menu open again.
+- Photos taken with the camera still arrive if Android closed the app in the background while the camera was open.
+- Reads HEIC and AVIF photos as well as JPEG, PNG and WebP, turned the right way up.
 
-Android 10 or later. SHA-256 is in SHA256SUMS. Installs over 1.0.0 and keeps everything.
+Android 10 or later. SHA-256 is in SHA256SUMS. Installs over 1.0.1 and keeps everything.
