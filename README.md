@@ -10,7 +10,40 @@
 
 ## About Colour My Photo
 
-Turn any photo into a colour-by-number picture and colour it in on your Android phone: classic square pixels (up to 300 across) or shaped, outlined regions like a paint-by-numbers canvas. Pinch and drag with two fingers to zoom, tap or drag to colour, then save the finished picture, a before-and-after, a replay video or GIF, or a printable A4 sheet.
+Colour My Photo turns your photos into colour-by-number pictures for grown-ups, in fine square pixels or shaped paint-by-numbers regions. Zoom with two fingers, colour, then save a print-size picture, a replay video or a printable sheet. It has no internet access at all.
+
+### Turning photos into pictures
+
+- **Pixels or regions:** Classic square pixels, 40 to 300 across, or shaped regions with smooth outlines in five detail levels from Relaxed to Master.
+- **Smart colours:** 8 to 64 colours picked the way the eye sees them, with look-alike colours merged so every number really is a different colour.
+- **Change any colour:** Tap a colour in the palette before you start and pick a new one.
+- **Photo prep:** Crop to square, 4:5, 3:4, 2:3, 9:16, 16:9 or free, rotate, mirror, and adjust brightness, contrast, saturation and warmth.
+- **Six styles:** True, Vivid, Pastel, Vintage, Mono and Pop Art.
+- **Subject cut-out:** Finds the person, pet or object on the phone so you can colour just the subject, or give it a white or blurred background.
+
+### Colouring
+
+- **Two-finger zoom:** Pinch and drag with two fingers to zoom and move. Numbers and grid lines fade in as you zoom.
+- **Fill tools:** Tap or drag to colour, fill a whole connected area, or fill every cell of one colour. Unlimited undo and redo.
+- **Find next:** Jumps to the nearest cell or region still to colour, with a pulse to show where.
+- **Highlighting and mini-map:** Shades every place the chosen colour goes, and shows where you are when zoomed in.
+- **See your photo:** Hold the eye button to see the original photo over the picture.
+- **Wrong colours your way:** Block them, mark them faintly, or allow them.
+
+### Saving and sharing
+
+- **Print-size pictures:** Crisp PNGs at 2048 or 4096 pixels, with or without outlines.
+- **Before and after:** Your photo beside the finished picture.
+- **Replay video and GIF:** Watch your picture come to life, and save it as an MP4 or a looping GIF.
+- **Printable sheet:** An A4 PDF with numbered outlines and a colour key, to colour by hand.
+
+### Made for everyone
+
+- **Progress and achievements:** Time spent, cells coloured, streaks and 14 achievements, kept on the phone.
+- **Accessibility:** Colour-blind shapes on each colour, large numbers, a high-contrast grid and a left-hand layout.
+- **Gallery and folders:** In progress and finished pictures, folders, sorting and a fresh copy of any picture.
+- **Home-screen widget:** Continue colouring with one tap. It shows no picture while the app lock is on.
+- **Light and dark:** Follows your phone's setting, or choose either.
 
 ## Download the Colour My Photo APK
 
