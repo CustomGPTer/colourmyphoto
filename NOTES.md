@@ -1,14 +1,7 @@
-Colour My Photo 1.0.3
+Colour My Photo 1.0.4.
 
-- Your progress is saved more safely: saves can no longer clash and damage a picture.
-- App lock: the app now always opens locked after Android closes it in the background.
-- App lock: popping out to the camera, your gallery or the share menu no longer locks you out.
-- App lock: after 5 wrong PINs there's a short wait before you can try again.
-- Turning the phone while preparing a shared photo no longer resets your crop.
-- Backups handle big galleries and cloud folders better.
-- Replay videos keep your picture's exact shape.
-- The picture can't be pushed off the screen, and tapping tiny cells zooms in first.
-- Mirror now flips the crop too, and the cut-out no longer pauses the screen.
-- Tap the opening screen to skip it.
+- With Drag to paint off, dragging to move the picture no longer paints where your finger lifted (with the All tool it could fill every matching cell).
+- Undo straight after the last fill now cancels the finish screen and the picture is no longer marked as complete. The finish is counted once, after it's safely saved.
+- Exports are only reported as saved once the file has been written and added to the gallery.
 
-Android 10 or later. SHA-256 is in SHA256SUMS. Installs over 1.0.2 and keeps everything.
+Installs over the earlier version and keeps everything.
