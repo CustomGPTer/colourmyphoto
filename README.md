@@ -44,6 +44,7 @@ Colour My Photo turns your photos into colour-by-number pictures for grown-ups, 
 - **Gallery and folders:** In progress and finished pictures, folders, sorting and a fresh copy of any picture.
 - **Home-screen widget:** Continue colouring with one tap. It shows no picture while the app lock is on.
 - **Light and dark:** Follows your phone's setting, or choose either.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Settings > Language.
 
 ## Download the Colour My Photo APK
 
